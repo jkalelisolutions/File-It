@@ -89,3 +89,13 @@
 2026-12-09 09:48:43,588 | INFO | HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
 2026-12-09 09:48:43,591 | ERROR | OpenAI authentication failed: Error code: 401 - {'error': {'message': 'Your API key has expired. Create a new API key to continue.', 'type': 'invalid_request_error', 'code': 'expired_secret_key', 'param': None}, 'status': 401}
 2026-12-09 09:48:43,594 | INFO | 127.0.0.1 - - [09/Dec/2026 09:48:43] "[35m[1mPOST /api/output HTTP/1.1[0m" 503 -
+2026-12-09 11:06:13,860 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-12-09 11:06:13,861 | INFO | [33mPress CTRL+C to quit[0m
+2026-12-09 11:06:13,863 | INFO |  * Restarting with stat
+2026-12-09 11:06:16,856 | WARNING |  * Debugger is active!
+2026-12-09 11:06:16,859 | INFO |  * Debugger PIN: 761-569-459
+2026-12-09 11:06:21,000 | INFO | 127.0.0.1 - - [09/Dec/2026 11:06:21] "GET / HTTP/1.1" 200 -
+2026-12-09 11:06:21,118 | INFO | 127.0.0.1 - - [09/Dec/2026 11:06:21] "GET /static/document.js HTTP/1.1" 200 -
+2026-12-09 11:07:07,260 | INFO | 127.0.0.1 - - [09/Dec/2026 11:07:07] "[36mGET / HTTP/1.1[0m" 304 -
+2026-12-09 11:07:07,322 | INFO | 127.0.0.1 - - [09/Dec/2026 11:07:07] "[36mGET /static/document.js HTTP/1.1[0m" 304 -
