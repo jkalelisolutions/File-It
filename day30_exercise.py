@@ -67,7 +67,7 @@ def research_topic(topic):
 def summarize_topic(research):
     """Condense the topic researched."""
     prompt = """
-         You are an assistant that takes on the researched topic and then condenses them into 5 main key points"""
+         You are an assistant that takes on the researched topic and then condenses them into main key points"""
     response = client.chat.completions.create(
         model="gpt-4o-mini",
         max_tokens=512,
@@ -143,6 +143,8 @@ def run_pipeline():
     except ValueError as error:
         return jsonify({"error": str(error)}), 502
 
+    if upload is None:
+      return jsonify({"error": "Choose a PDF file to continue."}), 400
     logging.info("Generated PDF summary for %s", secure_filename(upload.filename or "document.pdf"))
     return jsonify({
         "research": research,
